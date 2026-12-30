@@ -1,0 +1,10 @@
+opencv-python-headless
+mediapipe
+torch
+torchvision
+transformers
+streamlit
+Pillow
+numpy
+scikit-learn
+matplotlib
